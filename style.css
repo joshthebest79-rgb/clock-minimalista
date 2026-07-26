@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(198, 25, 60);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(208, 208, 208, 1 71%, rgba(159, 159, 159, 1) 100%)
+  );
+  font-family: "lato";
+}
+
+.container-Clock {
+  text-align: center;
+}
+
+.container-Clock h1 {
+  font-size: 5rem; /* 6rem si tienes la pantalla mas ancha */
+  font-weight: 400;
+  color: white;
+}
+
+.container-Clock p {
+  font-size: 1.8rem;
+  font-weight: 300;
+  font-family: verdana, geneva, tahoma, sans-serif;
+  color: white;
+}
